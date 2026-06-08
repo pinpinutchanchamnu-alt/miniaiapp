@@ -1,0 +1,117 @@
+body {
+    background: #fdebd3;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.game {
+    width: 320px;
+    background: white;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.cat-area {
+    position: relative;
+    height: 220px;
+}
+
+/* ตัวแมว */
+.cat {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 120px;
+    background: #ffcc99;
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+/* หูกระดิก */
+.ear {
+    width: 30px;
+    height: 40px;
+    background: #ffcc99;
+    position: absolute;
+    top: -20px;
+    border-radius: 50% 50% 0 0;
+}
+
+.ear.left {
+    left: 10px;
+}
+
+.ear.right {
+    right: 10px;
+}
+
+/* หน้า */
+.face {
+    position: relative;
+    top: 35px;
+}
+
+.eye {
+    width: 10px;
+    height: 10px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.eye.left {
+    left: 35px;
+}
+
+.eye.right {
+    right: 35px;
+}
+
+.mouth {
+    width: 20px;
+    height: 10px;
+    border-bottom: 3px solid black;
+    border-radius: 0 0 20px 20px;
+    margin: 20px auto 0;
+}
+
+/* อาหาร */
+.food {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    font-size: 30px;
+    transform: translateX(-50%);
+    animation: drop 0.8s forwards;
+}
+
+.hidden {
+    display: none;
+}
+
+/* อนิเมชันอาหารตก */
+@keyframes drop {
+    from {
+        top: 0;
+    }
+    to {
+        top: 120px;
+    }
+}
+
+/* อนิเมชันกิน */
+.cat.eating {
+    animation: eat 0.4s infinite alternate;
+}
+
+@keyframes eat {
+    from {
+        transform: translateX(-50%) scale(1);
+    }
+    to {
+        transform: translateX(-50%) scale(1.05);
+    }
+}

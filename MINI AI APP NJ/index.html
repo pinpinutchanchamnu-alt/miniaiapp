@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>เกมเลี้ยงแมว</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="game">
+    <h1>😺 เกมเลี้ยงแมว</h1>
+
+    <div class="cat-area">
+        <div id="cat" class="cat">
+            <div class="ear left"></div>
+            <div class="ear right"></div>
+            <div class="face">
+                <div class="eye left"></div>
+                <div class="eye right"></div>
+                <div class="mouth"></div>
+            </div>
+        </div>
+
+        <div id="food" class="food hidden">🍣</div>
+    </div>
+
+    <div class="status">
+        <p>ความหิว: <span id="hunger">50</span></p>
+    </div>
+
+    <button onclick="feedCat()">ให้อาหาร</button>
+    <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
